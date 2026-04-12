@@ -11,7 +11,7 @@ The files include the sample test cases already.
 You may modify the input lists inside the file to test different cases.
 
 ## Algorithm 1:
-Tree burning
+This program returns the minimum number of days it would take for all healthy trees to burn. If healthy trees can't be burnt then return -1.
 
 ## Algorithm 2:
-Delivery route planning
+This program returns the cheapest cost for a delivery with a limited number of stops. If there are no valid routes with allowed number of stops then return -1.
