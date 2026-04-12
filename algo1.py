@@ -39,10 +39,6 @@ def fire_burn_time(forest):
         return -1
     else:
         return days-1
-    
-
-def delivery_route():
-    pass
 
 if __name__ == "__main__":
     testForest1 = [[2,1,1],[1,1,0],[0,1,1]]
